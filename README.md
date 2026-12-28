@@ -23,4 +23,4 @@ Open `http://127.0.0.1:5000/` to upload an image. An optional ShanghaiTech-style
 
 Place matched `IMG_*.jpg` and `GT_IMG_*.mat` files in a `test/` folder in the project root. Open the app's metrics page and enter `test`, or run `csrnet.ipynb` from the project root in a Jupyter environment. The notebook's single-image example uses `IMG_7.jpg` and `GT_IMG_7.mat`.
 
-The original notebook run on 10 ShanghaiTech Part B test images recorded a mean absolute error of **12.80 people**, a mean squared error of **246.40**, and a mean relative error of **16.13%**. These results describe that 10-image subset. The app and notebook use different image preprocessing settings.
+A local notebook run with the project checkpoint on 10 ShanghaiTech Part B test images recorded a mean absolute error of **12.90 people**, a mean squared error of **253.70**, and a mean relative error of **16.17%**. These results describe that 10-image subset. The app and notebook use different image preprocessing settings.
