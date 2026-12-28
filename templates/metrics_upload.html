@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Upload Folder for Metrics</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      background: #f0f4f8;
+      color: #333;
+      padding: 20px;
+    }
+    h1 {
+      margin-bottom: 30px;
+      font-size: 2rem;
+      color: #2c3e50;
+    }
+    form {
+      margin-bottom: 20px;
+      width: 100%;
+      max-width: 400px;
+      background: #fff;
+      padding: 24px 18px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    label {
+      font-size: 1rem;
+      color: #34495e;
+      margin-bottom: 6px;
+    }
+    input[type="text"] {
+      padding: 10px;
+      border: 1px solid #bfc9d1;
+      border-radius: 5px;
+      font-size: 1rem;
+      margin-bottom: 10px;
+    }
+    button {
+      background-color: #3498db;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      font-size: 1rem;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #2980b9;
+    }
+    a {
+      color: #3498db;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.3s ease;
+      margin-top: 10px;
+    }
+    a:hover {
+      color: #2980b9;
+    }
+  </style>
+</head>
+<body>
+  <h1>Metrics Calculation</h1>
+  <form action="/metrics" method="post">
+    <label for="folder_path">Folder Path (relative to project):</label>
+    <input type="text" id="folder_path" name="folder_path" placeholder="e.g. test" required>
+    <button type="submit">Calculate Metrics</button>
+  </form>
+  <a href="/">Back to Prediction</a>
+</body>
+</html>
